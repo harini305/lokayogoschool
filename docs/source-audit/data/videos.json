@@ -1,0 +1,121 @@
+[
+ {
+  "id": "120c7942881317544bfd49a8b1758f40",
+  "pages": [
+   "online-yin-yoga-teacher-training"
+  ],
+  "file": "online-yin-yoga-teacher-training__stream-120c7942.mp4",
+  "poster": "online-yin-yoga-teacher-training__stream-120c7942__poster.jpg",
+  "resolution": "1280x720",
+  "duration_s": 148,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/120c7942881317544bfd49a8b1758f40/manifest/video.m3u8",
+  "bytes": 23777718
+ },
+ {
+  "id": "2cc139543702cbf4b73d056a02b23740",
+  "pages": [
+   "online-voice-training-for-yoga-teachers"
+  ],
+  "file": "online-voice-training-for-yoga-teachers__stream-2cc13954.mp4",
+  "poster": "online-voice-training-for-yoga-teachers__stream-2cc13954__poster.jpg",
+  "resolution": "1920x1080",
+  "duration_s": 246,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/2cc139543702cbf4b73d056a02b23740/manifest/video.m3u8",
+  "bytes": 41386799
+ },
+ {
+  "id": "502930997944d6fa5e38ad4b462fc956",
+  "pages": [
+   "online-breathwork-training"
+  ],
+  "file": "online-breathwork-training__stream-50293099.mp4",
+  "poster": "online-breathwork-training__stream-50293099__poster.jpg",
+  "resolution": "1280x720",
+  "duration_s": 93,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/502930997944d6fa5e38ad4b462fc956/manifest/video.m3u8",
+  "bytes": 20929572
+ },
+ {
+  "id": "50b1f6cd09a3de56823f2a0edf056787",
+  "pages": [
+   "online-meditation-training"
+  ],
+  "file": "online-meditation-training__stream-50b1f6cd.mp4",
+  "poster": "online-meditation-training__stream-50b1f6cd__poster.jpg",
+  "resolution": "1920x1080",
+  "duration_s": 54,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/50b1f6cd09a3de56823f2a0edf056787/manifest/video.m3u8",
+  "bytes": 11653420
+ },
+ {
+  "id": "95afa88b32282139455defe2d993c946",
+  "pages": [
+   "online-yoga-philosophy-course"
+  ],
+  "file": "online-yoga-philosophy-course__stream-95afa88b.mp4",
+  "poster": "online-yoga-philosophy-course__stream-95afa88b__poster.jpg",
+  "resolution": "1920x1080",
+  "duration_s": 323,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/95afa88b32282139455defe2d993c946/manifest/video.m3u8",
+  "bytes": 57420586
+ },
+ {
+  "id": "a29ed5f64e25304f1e2eec45dfadec50",
+  "pages": [
+   "200-hour-yoga-teacher-training",
+   "hybrid-200hr-ytt",
+   "yoga-teacher-training-australia"
+  ],
+  "file": "200-hour-yoga-teacher-training__stream-a29ed5f6.mp4",
+  "poster": "200-hour-yoga-teacher-training__stream-a29ed5f6__poster.jpg",
+  "resolution": "1920x1080",
+  "duration_s": 184,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/a29ed5f64e25304f1e2eec45dfadec50/manifest/video.m3u8",
+  "bytes": 95749712
+ },
+ {
+  "id": "c25d7f93751a5b254680b71aa8f39482",
+  "pages": [
+   "kids-yoga-teacher-training"
+  ],
+  "file": "kids-yoga-teacher-training__stream-c25d7f93.mp4",
+  "poster": "kids-yoga-teacher-training__stream-c25d7f93__poster.jpg",
+  "resolution": "1280x720",
+  "duration_s": 183,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/c25d7f93751a5b254680b71aa8f39482/manifest/video.m3u8",
+  "bytes": 13621776
+ },
+ {
+  "id": "fa693e0e116eca529cc66755316351f2",
+  "pages": [
+   "online-yoga-mechanics"
+  ],
+  "file": "online-yoga-mechanics__stream-fa693e0e.mp4",
+  "poster": "online-yoga-mechanics__stream-fa693e0e__poster.jpg",
+  "resolution": "1280x720",
+  "duration_s": 185,
+  "status": "ok",
+  "source": "https://customer-yj1sw4o8g8ws7asp.cloudflarestream.com/fa693e0e116eca529cc66755316351f2/manifest/video.m3u8",
+  "bytes": 26455447
+ },
+ {
+  "id": "vp:mD3HlXSd",
+  "pages": [
+   "online-yin-yoga-teacher-training"
+  ],
+  "file": "online-yin-yoga-teacher-training__videopress-mD3HlXSd.mp4",
+  "poster": "online-yin-yoga-teacher-training__videopress-mD3HlXSd__poster.jpg",
+  "resolution": "1280x720",
+  "duration_s": 148,
+  "status": "ok",
+  "source": "https://videos.files.wordpress.com/mD3HlXSd/yin-promo-2.28min.mp4",
+  "bytes": 19113371
+ }
+]

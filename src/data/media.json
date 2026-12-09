@@ -1,0 +1,594 @@
+{
+ "blog-images/YC_03786-1.jpg": {
+  "h": 1280,
+  "oh": 1280,
+  "ow": 1920,
+  "small": "/media/blog-images/YC_03786-1-800.webp",
+  "src": "/media/blog-images/YC_03786-1.webp",
+  "w": 1920
+ },
+ "blog-images/YC_3206.jpg": {
+  "h": 720,
+  "oh": 720,
+  "ow": 1080,
+  "small": "/media/blog-images/YC_3206-800.webp",
+  "src": "/media/blog-images/YC_3206.webp",
+  "w": 1080
+ },
+ "icons/image-1-1.png": {
+  "h": 80,
+  "oh": 80,
+  "ow": 143,
+  "small": null,
+  "src": "/media/icons/image-1-1.webp",
+  "w": 143
+ },
+ "images/1-1.png": {
+  "h": 1024,
+  "oh": 1024,
+  "ow": 1536,
+  "small": "/media/images/1-1-800.webp",
+  "src": "/media/images/1-1.webp",
+  "w": 1536
+ },
+ "images/20250425_110928.jpg": {
+  "h": 1920,
+  "oh": 4000,
+  "ow": 3000,
+  "small": "/media/images/20250425_110928-800.webp",
+  "src": "/media/images/20250425_110928.webp",
+  "w": 1440
+ },
+ "images/DSC_0409_1-1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_0409_1-1-800.webp",
+  "src": "/media/images/DSC_0409_1-1.webp",
+  "w": 1600
+ },
+ "images/DSC_0418_1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_0418_1-800.webp",
+  "src": "/media/images/DSC_0418_1.webp",
+  "w": 1600
+ },
+ "images/DSC_0438_1-1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_0438_1-1-800.webp",
+  "src": "/media/images/DSC_0438_1-1.webp",
+  "w": 1600
+ },
+ "images/DSC_0444_1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_0444_1-800.webp",
+  "src": "/media/images/DSC_0444_1.webp",
+  "w": 1600
+ },
+ "images/DSC_0499_1.jpg": {
+  "h": 1600,
+  "oh": 1600,
+  "ow": 1067,
+  "small": "/media/images/DSC_0499_1-800.webp",
+  "src": "/media/images/DSC_0499_1.webp",
+  "w": 1067
+ },
+ "images/DSC_0616_1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_0616_1-800.webp",
+  "src": "/media/images/DSC_0616_1.webp",
+  "w": 1600
+ },
+ "images/DSC_3342.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_3342-800.webp",
+  "src": "/media/images/DSC_3342.webp",
+  "w": 1600
+ },
+ "images/DSC_3428.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_3428-800.webp",
+  "src": "/media/images/DSC_3428.webp",
+  "w": 1600
+ },
+ "images/DSC_3439.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_3439-800.webp",
+  "src": "/media/images/DSC_3439.webp",
+  "w": 1600
+ },
+ "images/DSC_3567.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_3567-800.webp",
+  "src": "/media/images/DSC_3567.webp",
+  "w": 1600
+ },
+ "images/DSC_3643.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_3643-800.webp",
+  "src": "/media/images/DSC_3643.webp",
+  "w": 1600
+ },
+ "images/DSC_3660.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_3660-800.webp",
+  "src": "/media/images/DSC_3660.webp",
+  "w": 1600
+ },
+ "images/DSC_4560.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_4560-800.webp",
+  "src": "/media/images/DSC_4560.webp",
+  "w": 1600
+ },
+ "images/DSC_4988-HDR.jpg": {
+  "h": 1920,
+  "oh": 5990,
+  "ow": 3993,
+  "small": "/media/images/DSC_4988-HDR-800.webp",
+  "src": "/media/images/DSC_4988-HDR.webp",
+  "w": 1280
+ },
+ "images/DSC_5897.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_5897-800.webp",
+  "src": "/media/images/DSC_5897.webp",
+  "w": 1600
+ },
+ "images/DSC_7756-Copy.jpg": {
+  "h": 720,
+  "oh": 720,
+  "ow": 1080,
+  "small": "/media/images/DSC_7756-Copy-800.webp",
+  "src": "/media/images/DSC_7756-Copy.webp",
+  "w": 1080
+ },
+ "images/DSC_8860.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/DSC_8860-800.webp",
+  "src": "/media/images/DSC_8860.webp",
+  "w": 1600
+ },
+ "images/Deluxe-Garden-Room-3-1-scaled-1.webp": {
+  "h": 1280,
+  "oh": 1707,
+  "ow": 2560,
+  "small": "/media/images/Deluxe-Garden-Room-3-1-scaled-1-800.webp",
+  "src": "/media/images/Deluxe-Garden-Room-3-1-scaled-1.webp",
+  "w": 1920
+ },
+ "images/Deluxe-Garden-Room-9-scaled-1.webp": {
+  "h": 1280,
+  "oh": 1707,
+  "ow": 2560,
+  "small": "/media/images/Deluxe-Garden-Room-9-scaled-1-800.webp",
+  "src": "/media/images/Deluxe-Garden-Room-9-scaled-1.webp",
+  "w": 1920
+ },
+ "images/Deluxe-Panoramic-Room-14-1.webp": {
+  "h": 1280,
+  "oh": 1365,
+  "ow": 2048,
+  "small": "/media/images/Deluxe-Panoramic-Room-14-1-800.webp",
+  "src": "/media/images/Deluxe-Panoramic-Room-14-1.webp",
+  "w": 1920
+ },
+ "images/Deluxe-Panoramic-Room-16-scaled-1.webp": {
+  "h": 1280,
+  "oh": 1707,
+  "ow": 2560,
+  "small": "/media/images/Deluxe-Panoramic-Room-16-scaled-1-800.webp",
+  "src": "/media/images/Deluxe-Panoramic-Room-16-scaled-1.webp",
+  "w": 1920
+ },
+ "images/Deluxe-Pool-View-Room-1.webp": {
+  "h": 1280,
+  "oh": 1365,
+  "ow": 2048,
+  "small": "/media/images/Deluxe-Pool-View-Room-1-800.webp",
+  "src": "/media/images/Deluxe-Pool-View-Room-1.webp",
+  "w": 1920
+ },
+ "images/Deluxe-Pool-View-Room-15.webp": {
+  "h": 1281,
+  "oh": 1366,
+  "ow": 2048,
+  "small": "/media/images/Deluxe-Pool-View-Room-15-800.webp",
+  "src": "/media/images/Deluxe-Pool-View-Room-15.webp",
+  "w": 1920
+ },
+ "images/Ganesha-1.png": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 673,
+  "small": "/media/images/Ganesha-1-800.webp",
+  "src": "/media/images/Ganesha-1.webp",
+  "w": 673
+ },
+ "images/IMG_1284.jpg": {
+  "h": 1920,
+  "oh": 3088,
+  "ow": 2316,
+  "small": "/media/images/IMG_1284-800.webp",
+  "src": "/media/images/IMG_1284.webp",
+  "w": 1440
+ },
+ "images/IMG_2568.jpg": {
+  "h": 1920,
+  "oh": 2181,
+  "ow": 2181,
+  "small": "/media/images/IMG_2568-800.webp",
+  "src": "/media/images/IMG_2568.webp",
+  "w": 1920
+ },
+ "images/Image-42.jpg": {
+  "h": 1280,
+  "oh": 3648,
+  "ow": 5472,
+  "small": "/media/images/Image-42-800.webp",
+  "src": "/media/images/Image-42.webp",
+  "w": 1920
+ },
+ "images/Img-Feature-Main-15-1.jpg": {
+  "h": 552,
+  "oh": 552,
+  "ow": 582,
+  "small": null,
+  "src": "/media/images/Img-Feature-Main-15-1.webp",
+  "w": 582
+ },
+ "images/Img-Feature-Main-16-1.jpg": {
+  "h": 552,
+  "oh": 552,
+  "ow": 570,
+  "small": null,
+  "src": "/media/images/Img-Feature-Main-16-1.webp",
+  "w": 570
+ },
+ "images/Img-Feature-Main-20-1.jpg": {
+  "h": 916,
+  "oh": 916,
+  "ow": 582,
+  "small": null,
+  "src": "/media/images/Img-Feature-Main-20-1.webp",
+  "w": 582
+ },
+ "images/Img-Instuctor-3-1.jpg": {
+  "h": 600,
+  "oh": 600,
+  "ow": 570,
+  "small": null,
+  "src": "/media/images/Img-Instuctor-3-1.webp",
+  "w": 570
+ },
+ "images/Img-Instuctor-5-1.jpg": {
+  "h": 600,
+  "oh": 600,
+  "ow": 570,
+  "small": null,
+  "src": "/media/images/Img-Instuctor-5-1.webp",
+  "w": 570
+ },
+ "images/Img-Instuctor-6-1.jpg": {
+  "h": 600,
+  "oh": 600,
+  "ow": 570,
+  "small": null,
+  "src": "/media/images/Img-Instuctor-6-1.webp",
+  "w": 570
+ },
+ "images/Img-Instuctor-7-1.jpg": {
+  "h": 600,
+  "oh": 600,
+  "ow": 570,
+  "small": null,
+  "src": "/media/images/Img-Instuctor-7-1.webp",
+  "w": 570
+ },
+ "images/Img-Instuctor-8-1.jpg": {
+  "h": 600,
+  "oh": 600,
+  "ow": 570,
+  "small": null,
+  "src": "/media/images/Img-Instuctor-8-1.webp",
+  "w": 570
+ },
+ "images/P7120967-2.jpg": {
+  "h": 1080,
+  "oh": 1080,
+  "ow": 810,
+  "small": "/media/images/P7120967-2-800.webp",
+  "src": "/media/images/P7120967-2.webp",
+  "w": 810
+ },
+ "images/P7311285-2.jpg": {
+  "h": 1080,
+  "oh": 1080,
+  "ow": 810,
+  "small": "/media/images/P7311285-2-800.webp",
+  "src": "/media/images/P7311285-2.webp",
+  "w": 810
+ },
+ "images/Still-2026-05-07-163528_2.10.1-2.jpg": {
+  "h": 1254,
+  "oh": 1254,
+  "ow": 1600,
+  "small": "/media/images/Still-2026-05-07-163528_2.10.1-2-800.webp",
+  "src": "/media/images/Still-2026-05-07-163528_2.10.1-2.webp",
+  "w": 1600
+ },
+ "images/Taryn_LowRes-09.jpg": {
+  "h": 1920,
+  "oh": 2560,
+  "ow": 2048,
+  "small": "/media/images/Taryn_LowRes-09-800.webp",
+  "src": "/media/images/Taryn_LowRes-09.webp",
+  "w": 1536
+ },
+ "images/WhatsApp-Image-2026-04-24-at-6.47.10-PM.jpeg": {
+  "h": 1280,
+  "oh": 1280,
+  "ow": 960,
+  "small": "/media/images/WhatsApp-Image-2026-04-24-at-6.47.10-PM-800.webp",
+  "src": "/media/images/WhatsApp-Image-2026-04-24-at-6.47.10-PM.webp",
+  "w": 960
+ },
+ "images/YACEP.png": {
+  "h": 720,
+  "oh": 720,
+  "ow": 720,
+  "small": null,
+  "src": "/media/images/YACEP.webp",
+  "w": 720
+ },
+ "images/YC_08699.jpg": {
+  "h": 1024,
+  "oh": 1024,
+  "ow": 1536,
+  "small": "/media/images/YC_08699-800.webp",
+  "src": "/media/images/YC_08699.webp",
+  "w": 1536
+ },
+ "images/YC_08801.jpg": {
+  "h": 1280,
+  "oh": 1667,
+  "ow": 2500,
+  "small": "/media/images/YC_08801-800.webp",
+  "src": "/media/images/YC_08801.webp",
+  "w": 1920
+ },
+ "images/YC_09458.jpg": {
+  "h": 1280,
+  "oh": 1667,
+  "ow": 2500,
+  "small": "/media/images/YC_09458-800.webp",
+  "src": "/media/images/YC_09458.webp",
+  "w": 1920
+ },
+ "images/YC_1155.jpg": {
+  "h": 1280,
+  "oh": 4000,
+  "ow": 6000,
+  "small": "/media/images/YC_1155-800.webp",
+  "src": "/media/images/YC_1155.webp",
+  "w": 1920
+ },
+ "images/YC_1165-1.jpg": {
+  "h": 1280,
+  "oh": 4000,
+  "ow": 6000,
+  "small": "/media/images/YC_1165-1-800.webp",
+  "src": "/media/images/YC_1165-1.webp",
+  "w": 1920
+ },
+ "images/YC_1516.jpg": {
+  "h": 1280,
+  "oh": 4000,
+  "ow": 6000,
+  "small": "/media/images/YC_1516-800.webp",
+  "src": "/media/images/YC_1516.webp",
+  "w": 1920
+ },
+ "images/YC_3280-1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/YC_3280-1-800.webp",
+  "src": "/media/images/YC_3280-1.webp",
+  "w": 1600
+ },
+ "images/YC_9906_1.jpg": {
+  "h": 1067,
+  "oh": 1067,
+  "ow": 1600,
+  "small": "/media/images/YC_9906_1-800.webp",
+  "src": "/media/images/YC_9906_1.webp",
+  "w": 1600
+ },
+ "images/ashram-group.jpeg": {
+  "h": 1280,
+  "oh": 1280,
+  "ow": 960,
+  "small": "/media/images/ashram-group-800.webp",
+  "src": "/media/images/ashram-group.webp",
+  "w": 960
+ },
+ "images/beatles-ashram.jpeg": {
+  "h": 1280,
+  "oh": 1280,
+  "ow": 960,
+  "small": "/media/images/beatles-ashram-800.webp",
+  "src": "/media/images/beatles-ashram.webp",
+  "w": 960
+ },
+ "images/bioshot17-brighter.jpg": {
+  "h": 1920,
+  "oh": 4800,
+  "ow": 3200,
+  "small": "/media/images/bioshot17-brighter-800.webp",
+  "src": "/media/images/bioshot17-brighter.webp",
+  "w": 1280
+ },
+ "images/cfimg-1f81ad39.jpg": {
+  "h": 720,
+  "oh": 720,
+  "ow": 1080,
+  "small": "/media/images/cfimg-1f81ad39-800.webp",
+  "src": "/media/images/cfimg-1f81ad39.webp",
+  "w": 1080
+ },
+ "images/el-image_el-image_Img.jpg": {
+  "h": 379,
+  "oh": 379,
+  "ow": 608,
+  "small": null,
+  "src": "/media/images/el-image_el-image_Img.webp",
+  "w": 608
+ },
+ "images/mother-ganga.jpeg": {
+  "h": 1280,
+  "oh": 1280,
+  "ow": 960,
+  "small": "/media/images/mother-ganga-800.webp",
+  "src": "/media/images/mother-ganga.webp",
+  "w": 960
+ },
+ "images/vashishta-cave.jpeg": {
+  "h": 1280,
+  "oh": 1280,
+  "ow": 960,
+  "small": "/media/images/vashishta-cave-800.webp",
+  "src": "/media/images/vashishta-cave.webp",
+  "w": 960
+ },
+ "images/women.jpg": {
+  "h": 853,
+  "oh": 853,
+  "ow": 1280,
+  "small": "/media/images/women-800.webp",
+  "src": "/media/images/women.webp",
+  "w": 1280
+ },
+ "logos/press-accreditation/ERYT200-NEW.png": {
+  "h": 720,
+  "oh": 720,
+  "ow": 720,
+  "small": null,
+  "src": "/media/logos/press-accreditation/ERYT200-NEW.webp",
+  "w": 720
+ },
+ "logos/press-accreditation/ERYT500-NEW.png": {
+  "h": 720,
+  "oh": 720,
+  "ow": 720,
+  "small": null,
+  "src": "/media/logos/press-accreditation/ERYT500-NEW.webp",
+  "w": 720
+ },
+ "logos/press-accreditation/RYS200-NEW.png": {
+  "h": 720,
+  "oh": 720,
+  "ow": 720,
+  "small": null,
+  "src": "/media/logos/press-accreditation/RYS200-NEW.webp",
+  "w": 720
+ },
+ "logos/press-accreditation/Yoga-Alliance-certificate.png": {
+  "h": 1487,
+  "oh": 1549,
+  "ow": 2000,
+  "small": "/media/logos/press-accreditation/Yoga-Alliance-certificate-800.webp",
+  "src": "/media/logos/press-accreditation/Yoga-Alliance-certificate.webp",
+  "w": 1920
+ },
+ "logos/press-accreditation/el-image_Logo-Yoga-Alliance-1.jpg": {
+  "h": 72,
+  "oh": 72,
+  "ow": 240,
+  "small": null,
+  "src": "/media/logos/press-accreditation/el-image_Logo-Yoga-Alliance-1.webp",
+  "w": 240
+ },
+ "logos/press-accreditation/el-image_Logo-Yoga-Alliance-2.jpg": {
+  "h": 72,
+  "oh": 72,
+  "ow": 240,
+  "small": null,
+  "src": "/media/logos/press-accreditation/el-image_Logo-Yoga-Alliance-2.webp",
+  "w": 240
+ },
+ "logos/press-accreditation/el-image_Logo-Yoga-Alliance-3.jpg": {
+  "h": 72,
+  "oh": 72,
+  "ow": 240,
+  "small": null,
+  "src": "/media/logos/press-accreditation/el-image_Logo-Yoga-Alliance-3.webp",
+  "w": 240
+ },
+ "logos/press-accreditation/el-image_Logo-Yoga-Alliance.jpg": {
+  "h": 72,
+  "oh": 72,
+  "ow": 240,
+  "small": null,
+  "src": "/media/logos/press-accreditation/el-image_Logo-Yoga-Alliance.webp",
+  "w": 240
+ },
+ "videos/200-hour-yoga-teacher-training__stream-a29ed5f6.mp4": {
+  "poster": "/media/videos/200-hour-yoga-teacher-training__stream-a29ed5f6__poster.webp",
+  "src": "/media/videos/200-hour-yoga-teacher-training__stream-a29ed5f6.mp4"
+ },
+ "videos/kids-yoga-teacher-training__stream-c25d7f93.mp4": {
+  "poster": "/media/videos/kids-yoga-teacher-training__stream-c25d7f93__poster.webp",
+  "src": "/media/videos/kids-yoga-teacher-training__stream-c25d7f93.mp4"
+ },
+ "videos/online-breathwork-training__stream-50293099.mp4": {
+  "poster": "/media/videos/online-breathwork-training__stream-50293099__poster.webp",
+  "src": "/media/videos/online-breathwork-training__stream-50293099.mp4"
+ },
+ "videos/online-meditation-training__stream-50b1f6cd.mp4": {
+  "poster": "/media/videos/online-meditation-training__stream-50b1f6cd__poster.webp",
+  "src": "/media/videos/online-meditation-training__stream-50b1f6cd.mp4"
+ },
+ "videos/online-voice-training-for-yoga-teachers__stream-2cc13954.mp4": {
+  "poster": "/media/videos/online-voice-training-for-yoga-teachers__stream-2cc13954__poster.webp",
+  "src": "/media/videos/online-voice-training-for-yoga-teachers__stream-2cc13954.mp4"
+ },
+ "videos/online-yin-yoga-teacher-training__stream-120c7942.mp4": {
+  "poster": "/media/videos/online-yin-yoga-teacher-training__stream-120c7942__poster.webp",
+  "src": "/media/videos/online-yin-yoga-teacher-training__stream-120c7942.mp4"
+ },
+ "videos/online-yoga-mechanics__stream-fa693e0e.mp4": {
+  "poster": "/media/videos/online-yoga-mechanics__stream-fa693e0e__poster.webp",
+  "src": "/media/videos/online-yoga-mechanics__stream-fa693e0e.mp4"
+ },
+ "videos/online-yoga-philosophy-course__stream-95afa88b.mp4": {
+  "poster": "/media/videos/online-yoga-philosophy-course__stream-95afa88b__poster.webp",
+  "src": "/media/videos/online-yoga-philosophy-course__stream-95afa88b.mp4"
+ }
+}
