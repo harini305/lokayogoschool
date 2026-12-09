@@ -4,7 +4,7 @@ import { site } from "@/data/site";
 import Hero from "@/components/Hero";
 import Img from "@/components/Img";
 import ProgrammeSwitcher from "@/components/ProgrammeSwitcher";
-import Quotes from "@/components/Quotes";
+import QuoteStage from "@/components/QuoteStage";
 import VideoLightbox from "@/components/VideoLightbox";
 import ClosingBand from "@/components/ClosingBand";
 import ShalaExplorer from "@/components/ShalaExplorer";
@@ -85,20 +85,18 @@ export default function Home() {
 
       <section className="field field--mist" aria-labelledby="voices-title">
         <div className="wrap">
-          <div className="voices__grid">
-            <figure className="voices__feature" data-reveal>
-              <h2 id="voices-title" className="visually-hidden">Hear it Directly from our Graduates</h2>
-              <blockquote>“{featuredQuote.quote.replace(/^[“"]|[”"]$/g, "")}”</blockquote>
-              <figcaption>{featuredQuote.name}<span>{featuredQuote.place}</span></figcaption>
-            </figure>
-            <div className="voices__film" data-reveal>
+          <div className="voices-x">
+            <div className="voices-x__side" data-reveal>
+              <h2 id="voices-title">Hear it Directly from our Graduates</h2>
+              <QuoteStage items={[featuredQuote, ...testimonials]} />
+            </div>
+            <div className="voices-x__film" data-reveal>
               <VideoLightbox video={FILM} label="Hear it directly from our graduates: the Loka 200-hour YTT film" />
             </div>
           </div>
-          <Quotes items={testimonials} max={4} />
-          <div className="press" data-reveal>
+          <div className="press-x" data-reveal>
             <span className="press__label">As seen on</span>
-            {press.map((p) => <Img key={p.name} src={p.image} alt={p.name} sizes="160px" />)}
+            <ul>{press.map((p) => <li key={p.name}><Img src={p.image} alt={p.name} sizes="200px" /></li>)}</ul>
           </div>
         </div>
       </section>
