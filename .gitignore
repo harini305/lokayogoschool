@@ -4,8 +4,8 @@ out
 .vercel
 .env*
 npm-debug.log*
-# source audit evidence stays local (630 MB)
-docs/source-audit/original-assets
-docs/source-audit/raw-html
-docs/source-audit/raw-css
+# audit evidence, originals and working docs stay local
+docs/
 .taste-skill
+design-backups/
+*.png.tmp
