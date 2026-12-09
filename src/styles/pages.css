@@ -868,3 +868,12 @@
 @media (prefers-reduced-motion: reduce) { .qstage__card { animation: none; } }
 @media (max-width: 900px) { .voices-x { grid-template-columns: 1fr; } .voices-x__film .video-btn { min-height: 0; aspect-ratio: 16 / 9; } .press-x { flex-direction: column; align-items: flex-start; } .press-x ul { grid-template-columns: 1fr 1fr; width: 100%; } }
 .voices-x__film .video-btn img { object-position: 85% center; }
+
+/* No decorative ring lines over or around photos (read as a layout issue) */
+.ringed::after,
+.hero__ring,
+.swap__ring,
+.explorer__ring,
+.founder__photo::after,
+.person__photo::after { display: none !important; content: none !important; }
+.shalax__inset { border: 0 !important; }
