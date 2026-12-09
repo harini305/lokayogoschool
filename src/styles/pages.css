@@ -810,3 +810,20 @@
 @media (min-width: 900px) and (min-height: 600px) {
   .closing.fit-footer { min-height: calc(100svh - var(--footer-h)); }
 }
+
+/* home: shala explorer */
+.shalax { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(24px, 4vw, 56px); align-items: stretch; }
+.shalax__side { display: flex; flex-direction: column; gap: 18px; }
+.shalax__side .btn { align-self: flex-start; margin-top: auto; }
+.shalax__list { display: grid; gap: 6px; }
+.shalax__item { width: 100%; text-align: left; border: 0; border-radius: var(--radius); background: var(--mist); padding: 14px 18px; display: grid; gap: 4px; transition: background-color var(--t-hover) ease, color var(--t-hover) ease; }
+.shalax__name { font-family: var(--font-head); font-size: var(--fs-h3); line-height: 1.2; }
+.shalax__text { display: none; font-size: 16px; line-height: 1.5; }
+.shalax__item.is-active { background: var(--lagoon); color: #fff; }
+.shalax__item.is-active .shalax__text { display: block; color: var(--on-dark-soft); animation: plateIn 220ms var(--ease-out); }
+.shalax__stage { position: relative; border-radius: 14px; overflow: hidden; min-height: 520px; isolation: isolate; }
+.shalax__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 600ms ease; }
+.shalax__img.is-on { opacity: 1; }
+.shalax__inset { position: absolute; left: 22px; bottom: 22px; width: clamp(120px, 13vw, 190px); border: 5px solid #fff; z-index: 2; }
+.shalax__inset img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 900px) { .shalax { grid-template-columns: 1fr; } .shalax__stage { min-height: 0; aspect-ratio: 4 / 3; order: -1; } }

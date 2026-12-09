@@ -7,6 +7,8 @@ import ProgrammeSwitcher from "@/components/ProgrammeSwitcher";
 import Quotes from "@/components/Quotes";
 import VideoLightbox from "@/components/VideoLightbox";
 import ClosingBand from "@/components/ClosingBand";
+import ShalaExplorer from "@/components/ShalaExplorer";
+import { accommodation } from "@/data/ytt";
 
 const FILM = "videos/200-hour-yoga-teacher-training__stream-a29ed5f6.mp4";
 const first = (t) => t.split(/(?<=[.!?])\s/)[0];
@@ -64,18 +66,17 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="wrap trio" aria-labelledby="shala-title">
-        <div className="trio__shapes" data-reveal-group>
-          <div className="zoom"><Img src={shala.images[0]} alt="Inside the Bali Yoga Shala, mats laid out by the windows" sizes="(max-width: 900px) 46vw, 22vw" /></div>
-          <div className="circle ringed zoom"><Img src={shala.images[1]} alt="The shala's floor-to-ceiling windows over the rice fields" sizes="(max-width: 900px) 46vw, 22vw" /></div>
-          <div className="zoom"><Img src={shala.images[2]} alt="Bolsters and mats ready for class in the shala" sizes="(max-width: 900px) 46vw, 22vw" /></div>
-        </div>
-        <div className="trio__text" data-reveal>
-          <h2 id="shala-title">{shala.title}</h2>
-          <p className="lead">{shala.paragraphs[0]}</p>
-          <Link href="/about#shala" prefetch={false} className="btn btn--outline">Explore the shala</Link>
-        </div>
-      </section>
+      <ShalaExplorer
+        title={shala.title}
+        lead={shala.paragraphs[0]}
+        inset={{ src: "images/DSC_3567.jpg", alt: "A class practising in the shala" }}
+        features={accommodation.features.map((f, k) => ({
+          title: f.title,
+          text: f.text.split(/(?<=[.!?])\s/)[0],
+          image: ["images/DSC_0418_1.jpg", "images/DSC_0444_1.jpg", "images/DSC_0616_1.jpg", "images/DSC_0499_1.jpg", "images/DSC_0409_1-1.jpg"][k % 5],
+          alt: "The Bali Yoga Shala in Kedungu",
+        }))}
+      />
 
       <section className="field field--mist" aria-labelledby="voices-title">
         <div className="wrap">
