@@ -11,7 +11,11 @@ export default function Accordion({ items, name, render }) {
             <span>{it.q || it.title}</span>
             <span className="acc__icon" aria-hidden="true" />
           </summary>
-          <div className="acc__a">{render ? render(it) : <p>{it.a || it.text}</p>}</div>
+          <div className="acc__a">
+            {render ? render(it) : it.list ? (
+              <ul className="spiral-list">{it.list.map((l) => <li key={l}>{l}</li>)}</ul>
+            ) : <p>{it.a || it.text}</p>}
+          </div>
         </details>
       ))}
     </div>

@@ -75,7 +75,6 @@ export default function Hero({ title, lead, images, actions = [], facts = [] }) 
             </div>
           </div>
         </div>
-        <div className="hero__ring hero__ring--raspberry" aria-hidden="true" />
       </div>
     </section>
   );

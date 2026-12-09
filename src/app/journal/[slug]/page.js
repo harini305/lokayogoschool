@@ -50,12 +50,8 @@ export default async function Article({ params }) {
         <div className="prose" style={{ marginTop: 28 }}>
           {a.blocks.map((b, i) => <Block key={i} b={b} />)}
         </div>
-        <aside className="article__related">
-          <p className="small soft" style={{ margin: 0 }}>Keep learning with Loka</p>
-          <Link href={a.related.href} prefetch={false} className="btn btn--primary">{a.related.label}</Link>
-        </aside>
       </article>
-      <ClosingBand word="LEARN" sentence={a.related.label} href={a.related.href} />
+      <ClosingBand title="Keep learning with Loka" text={a.related.label} image="images/DSC_0418_1.jpg" alt="The Bali Yoga Shala" href={a.related.href} cta={a.related.label} />
     </div>
   );
 }

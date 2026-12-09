@@ -1,17 +1,15 @@
 import Link from "next/link";
-import { heroLead, lokaMeaning, programmes, founders, shala, testimonials, featuredQuote, press } from "@/data/home";
-import { articles } from "@/data/journal";
+import { heroLead, programmes, founders, shala, testimonials, featuredQuote, press } from "@/data/home";
 import { site } from "@/data/site";
-import { aboutIntro } from "@/data/about";
 import Hero from "@/components/Hero";
 import Img from "@/components/Img";
 import ProgrammeSwitcher from "@/components/ProgrammeSwitcher";
 import Quotes from "@/components/Quotes";
 import VideoLightbox from "@/components/VideoLightbox";
-import GuideList from "@/components/GuideList";
 import ClosingBand from "@/components/ClosingBand";
 
 const FILM = "videos/200-hour-yoga-teacher-training__stream-a29ed5f6.mp4";
+const first = (t) => t.split(/(?<=[.!?])\s/)[0];
 
 const FACTS = {
   "200hr": [["Next training", "July 3 – 30, 2027"], ["Format", "28-day residential"], ["From", "USD $2,800"]],
@@ -20,25 +18,9 @@ const FACTS = {
   online: [["Courses", "10 trainings + English"], ["Hours", "Yoga Alliance CE (YACEP)"], ["From", "$99"]],
   retreats: [["India", "29 March – 6 April 2027"], ["Japan", "March 28 – April 2"], ["India price", "USD 1,500 all-inclusive"]],
 };
-
-const APPLY = {
-  "200hr": "/contact?topic=200hr",
-  "100hr": "/contact?topic=100hr",
-  hybrid: "/contact?topic=hybrid",
-  online: "/contact?topic=online",
-  retreats: "/contact?topic=india",
-};
+const APPLY = { "200hr": "/contact?topic=200hr", "100hr": "/contact?topic=100hr", hybrid: "/contact?topic=hybrid", online: "/contact?topic=online", retreats: "/contact?topic=india" };
 
 export default function Home() {
-  // "Loka: 'World', 'Universe', 'Plane', 'Realm'. Loka can also mean 'a state of light', 'heaven' or 'the ascension of the soul'."
-  const curly = (t) => t.replace(/'(?=\w)/g, "‘").replace(/'/g, "’");
-  const [m1, m2] = curly(lokaMeaning).split(/(?<=\.)\s/);
-  const guideSlugs = ["what-are-the-7-chakras", "what-are-the-8-limbs-of-yoga", "difference-between-pranayama-and-breathwork"];
-  const guides = guideSlugs
-    .map((s) => articles.find((a) => a.slug === s))
-    .filter(Boolean)
-    .map((a) => ({ href: `/journal/${a.slug}`, title: a.title, excerpt: a.excerpt, category: a.category, image: a.image }));
-
   return (
     <div className="page">
       <Hero
@@ -50,10 +32,7 @@ export default function Home() {
           { src: "images/YC_09458.jpg", alt: "A teacher adjusting students during a training in the shala" },
           { src: "images/DSC_8860.jpg", alt: "Graduates around a flower mandala holding their certificates" },
         ]}
-        actions={[
-          { href: "/teacher-training-bali", label: "Explore Bali YTT" },
-          { href: "/online-courses", label: "Online courses" },
-        ]}
+        actions={[{ href: "/teacher-training-bali", label: "Explore Bali YTT" }, { href: "/online-courses", label: "Online courses" }]}
         facts={[
           { label: "Yoga Alliance", value: "RYS 200 accredited" },
           { label: "Teaching since", value: String(site.since) },
@@ -62,41 +41,23 @@ export default function Home() {
         ]}
       />
 
-      <section className="wrap statement" aria-label="What Loka means">
-        <p data-reveal>
-          {m1.replace(/\.$/, "")}
-          <span className="thumb"><Img src="images/DSC_0616_1.jpg" alt="" sizes="60px" /></span>
-          {". "}
-          {m2.replace(/ ‘heaven’ or ‘the ascension of the soul’\.$/, "")}
-          <span className="thumb"><Img src="images/YC_1516.jpg" alt="" sizes="60px" /></span>
-          {" ‘heaven’ or ‘the ascension of the soul’."}
-        </p>
-        <div className="statement__aside" data-reveal>
-          <p>{aboutIntro.paragraphs[1]} {aboutIntro.paragraphs[2]}</p>
-          <Link href="/about" prefetch={false} className="btn btn--outline">About Loka</Link>
-        </div>
-      </section>
-
       <ProgrammeSwitcher
         title="Loka Yoga School also offers"
-        items={programmes.map((p) => ({ ...p, apply: APPLY[p.key] || "/contact", facts: FACTS[p.key] || [] }))}
+        items={programmes.map((p) => ({ ...p, text: first(p.text), apply: APPLY[p.key] || "/contact", facts: FACTS[p.key] || [] }))}
       />
 
       <section className="inset-panel" aria-labelledby="founders-title">
         <div className="inset-panel__grid">
           <div className="inset-panel__left" data-reveal>
             <h2 id="founders-title">{founders.title}</h2>
-            <p className="inset-panel__lead">{founders.text.split(/(?<=\.)\s/).slice(0, 2).join(" ")}</p>
+            <p className="inset-panel__lead">{first(founders.text)}</p>
             <div className="inset-panel__photo circle" data-unmask>
               <Img src={founders.image} alt="Taryn and Yann, founders of Loka Yoga School" sizes="(max-width: 900px) 86vw, 38vw" />
             </div>
           </div>
           <div className="inset-panel__people" data-reveal-group>
             {founders.people.map((p) => (
-              <div key={p.name}>
-                <h3>{p.name}</h3>
-                <p>{p.text}</p>
-              </div>
+              <div key={p.name}><h3>{p.name}</h3><p>{first(p.text)}</p></div>
             ))}
             <div><Link href="/about#founders" prefetch={false} className="btn btn--light">Meet the founders</Link></div>
           </div>
@@ -111,7 +72,7 @@ export default function Home() {
         </div>
         <div className="trio__text" data-reveal>
           <h2 id="shala-title">{shala.title}</h2>
-          {shala.paragraphs.map((p) => <p key={p} className="lead">{p}</p>)}
+          <p className="lead">{shala.paragraphs[0]}</p>
           <Link href="/about#shala" prefetch={false} className="btn btn--outline">Explore the shala</Link>
         </div>
       </section>
@@ -128,7 +89,7 @@ export default function Home() {
               <VideoLightbox video={FILM} label="Hear it directly from our graduates: the Loka 200-hour YTT film" />
             </div>
           </div>
-          <Quotes items={testimonials} />
+          <Quotes items={testimonials} max={4} />
           <div className="press" data-reveal>
             <span className="press__label">As seen on</span>
             {press.map((p) => <Img key={p.name} src={p.image} alt={p.name} sizes="160px" />)}
@@ -136,17 +97,13 @@ export default function Home() {
         </div>
       </section>
 
-      {guides.length > 0 && (
-        <section className="wrap" aria-labelledby="guides-title">
-          <div className="head" data-reveal>
-            <h2 id="guides-title">Most-read guides</h2>
-            <p>Our Loka Yoga Blog is a curated space where Science Meets Spirituality, offering deep dives into yoga anatomy, ancient philosophy, and practical wisdom to support your personal growth and teaching journey.</p>
-          </div>
-          <GuideList items={guides} />
-        </section>
-      )}
-
-      <ClosingBand word="APPLY" sentence="Live your dream: the next 200hr YTT in Bali starts July 3, 2027." href="/contact?topic=200hr" />
+      <ClosingBand
+        title="Live your dream"
+        text="The next 200hr YTT in Bali starts July 3, 2027."
+        image="images/DSC_8860.jpg"
+        alt="Graduates around a flower mandala holding their certificates"
+        href="/contact?topic=200hr"
+      />
     </div>
   );
 }

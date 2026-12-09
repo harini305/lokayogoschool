@@ -22,11 +22,13 @@ export default function Footer() {
           ))}
         </div>
       </div>
-      <div className="wrap site-footer__base">
-        <span>{site.copyright}</span>
-        <a href={`mailto:${site.email}`}>{site.email}</a>
-        <a href={`https://wa.me/${site.phone.replace(/\D/g, "")}`}>WhatsApp {site.phoneDisplay}</a>
-        <span className="site-footer__safe">{site.safeSpace}</span>
+      <div className="site-footer__base">
+        <div className="wrap site-footer__base-inner">
+          <span>{site.copyright}</span>
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+          <a href={`https://wa.me/${site.phone.replace(/\D/g, "")}`}>WhatsApp {site.phoneDisplay}</a>
+          <span className="site-footer__safe">{site.safeSpace}</span>
+        </div>
       </div>
     </footer>
   );

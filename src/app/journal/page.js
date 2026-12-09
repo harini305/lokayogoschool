@@ -22,7 +22,7 @@ export default function Journal() {
           items={articles.map((a) => ({ href: `/journal/${a.slug}`, title: a.title, excerpt: a.excerpt.split(/(?<=\.)\s/)[0], category: `${a.category}, ${a.readMinutes} min`, image: a.image }))}
         />
       </section>
-      <ClosingBand word="LEARN" sentence="Internationally certified courses, led by experts, taking you on a journey of transformation and setting you up for success, no matter where in the world you are!" href="/online-courses" />
+      <ClosingBand title="Online Trainings" text="Start the day you enrol. Nothing to wait for and no timetable to keep." image="images/YC_08699.jpg" alt="Taryn teaching" href="/online-courses" cta="Explore online courses" />
     </div>
   );
 }
