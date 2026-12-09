@@ -161,3 +161,6 @@ a, button, summary, label { touch-action: manipulation; -webkit-tap-highlight-co
 .explorer__price, .calc__solo, .calc__price, .plan__price, .pkg__price, .drawer__price { font-variant-numeric: tabular-nums; }
 .cform select { color: var(--ink); background-color: #fff; }
 .wa-float { bottom: calc(clamp(14px, 2vw, 28px) + env(safe-area-inset-bottom, 0px)); }
+
+/* text reveal masks: room for descenders so letters never clip */
+.split-line-mask, [class*="split-line"] { padding-bottom: 0.1em; margin-bottom: -0.1em; }

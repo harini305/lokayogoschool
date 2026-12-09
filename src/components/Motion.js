@@ -4,9 +4,10 @@ import { usePathname } from "next/navigation";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CustomEase } from "gsap/CustomEase";
+import { SplitText } from "gsap/SplitText";
 
 if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger, CustomEase);
+  gsap.registerPlugin(ScrollTrigger, CustomEase, SplitText);
   // exact curves from the `animate` skill
   CustomEase.create("lokaOut", "0.23,1,0.32,1");
   CustomEase.create("lokaInOut", "0.77,0,0.175,1");
@@ -51,6 +52,21 @@ export default function Motion() {
           onStart: () => show(group),
         });
       });
+
+      // Text reveal: headings rise line by line out of a mask, once (hero H1 on load).
+      if (!reduce) {
+        gsap.utils.toArray("main h1, main h2").forEach((h) => {
+          if (h.closest(".visually-hidden, dialog") || h.classList.contains("visually-hidden")) return;
+          const isHero = !!h.closest(".hero");
+          SplitText.create(h, {
+            type: "lines", mask: "lines", linesClass: "split-line", autoSplit: true,
+            onSplit: (self) => gsap.from(self.lines, {
+              yPercent: 105, duration: 0.9, ease: "lokaOut", stagger: 0.09, delay: isHero ? 0.25 : 0,
+              scrollTrigger: isHero ? undefined : { trigger: h, start: "top 90%", once: true },
+            }),
+          });
+        });
+      }
 
       gsap.utils.toArray("[data-unmask]").forEach((el) => {
         const img = el.querySelector("img, video");
