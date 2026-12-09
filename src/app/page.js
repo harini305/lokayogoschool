@@ -8,6 +8,8 @@ import Quotes from "@/components/Quotes";
 import VideoLightbox from "@/components/VideoLightbox";
 import ClosingBand from "@/components/ClosingBand";
 import ShalaExplorer from "@/components/ShalaExplorer";
+import FounderPanels from "@/components/FounderPanels";
+import { founderBios } from "@/data/about";
 import { accommodation } from "@/data/ytt";
 
 const FILM = "videos/200-hour-yoga-teacher-training__stream-a29ed5f6.mp4";
@@ -48,21 +50,24 @@ export default function Home() {
         items={programmes.map((p) => ({ ...p, text: first(p.text), apply: APPLY[p.key] || "/contact", facts: FACTS[p.key] || [] }))}
       />
 
-      <section className="inset-panel" aria-labelledby="founders-title">
-        <div className="inset-panel__grid">
-          <div className="inset-panel__left" data-reveal>
+      <section className="inset-panel founders-x" aria-labelledby="founders-title">
+        <div className="founders-x__grid">
+          <div className="founders-x__side" data-reveal>
             <h2 id="founders-title">{founders.title}</h2>
             <p className="inset-panel__lead">{first(founders.text)}</p>
-            <div className="inset-panel__photo circle" data-unmask>
-              <Img src={founders.image} alt="Taryn and Yann, founders of Loka Yoga School" sizes="(max-width: 900px) 86vw, 38vw" />
-            </div>
+            <ul className="chips">
+              {founderBios.flatMap((f) => f.credentials.slice(0, 2)).map((c) => <li key={c} className="chip">{c}</li>)}
+            </ul>
+            <Link href="/about#founders" prefetch={false} className="btn btn--light">Meet the founders</Link>
           </div>
-          <div className="inset-panel__people" data-reveal-group>
-            {founders.people.map((p) => (
-              <div key={p.name}><h3>{p.name}</h3><p>{first(p.text)}</p></div>
-            ))}
-            <div><Link href="/about#founders" prefetch={false} className="btn btn--light">Meet the founders</Link></div>
-          </div>
+          <FounderPanels
+            people={founders.people.map((p, k) => ({
+              name: founderBios[k]?.name || p.name,
+              role: founderBios[k]?.role,
+              text: first(p.text),
+              image: founderBios[k]?.image,
+            }))}
+          />
         </div>
       </section>
 

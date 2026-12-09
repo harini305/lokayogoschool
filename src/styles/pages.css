@@ -827,3 +827,22 @@
 .shalax__inset { position: absolute; left: 22px; bottom: 22px; width: clamp(120px, 13vw, 190px); border: 5px solid #fff; z-index: 2; }
 .shalax__inset img { width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 900px) { .shalax { grid-template-columns: 1fr; } .shalax__stage { min-height: 0; aspect-ratio: 4 / 3; order: -1; } }
+
+/* home: founders with expanding portrait panels */
+.founders-x__grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 56px); padding: clamp(28px, 4vw, 48px); align-items: stretch; }
+.founders-x__side { display: flex; flex-direction: column; gap: 18px; justify-content: center; }
+.founders-x__side h2 { color: #fff; }
+.founders-x__side .chip { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.founders-x__side .btn { align-self: flex-start; }
+.fpanels { display: flex; gap: 10px; min-height: clamp(420px, 62svh, 600px); }
+.fpanel { position: relative; flex: 1 1 0; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: var(--lagoon-2); text-align: left; transition: flex-grow 450ms var(--ease-in-out); }
+.fpanel.is-active { flex-grow: 1.8; }
+.fpanel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.fpanel__card { position: absolute; left: 12px; right: 12px; bottom: 12px; background: #fff; color: var(--ink); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; }
+.fpanel__name { font-family: var(--font-head); font-size: var(--fs-h3); line-height: 1.15; }
+.fpanel__role { font-size: 14px; font-weight: 600; color: var(--lagoon); }
+.fpanel__text { display: none; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+.fpanel.is-active .fpanel__text { display: block; animation: plateIn 260ms var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .fpanel { transition: none; } }
+@media (max-width: 900px) { .founders-x__grid { grid-template-columns: 1fr; } .fpanels { min-height: 460px; } }
+@media (max-width: 560px) { .fpanels { flex-direction: column; min-height: 0; } .fpanel { min-height: 300px; } }
